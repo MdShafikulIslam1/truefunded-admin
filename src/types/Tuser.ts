@@ -1,0 +1,22 @@
+export type TUser = {
+  id: string;
+  firstName: string;
+  lastName: string;
+  email: string;
+  password: string;
+  phone: string;
+  country?: string;
+  address?: string;
+  language?: string;
+  photo?: string;
+  gender: string;
+  city?: string;
+  street?: string;
+  postalCode?: string;
+  isVerified: boolean;
+  kycVerified: boolean;
+  referralToken?: string;
+  affiliateToken?: string;
+  createdAt: Date;
+  updatedAt: Date;
+};
